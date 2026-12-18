@@ -42,8 +42,8 @@ benchmark = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/shovalbenjer/sqltok"
-Repository = "https://github.com/shovalbenjer/sqltok"
+Homepage = "https://github.com/Zion-sewers/sqltok"
+Repository = "https://github.com/Zion-sewers/sqltok"
 
 [tool.hatch.build.targets.wheel]
 packages = ["sqltok"]

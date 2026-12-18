@@ -8,7 +8,7 @@ developer setup, local workflow, and pull request guidelines.
 Clone the repository and install the package with its development extras:
 
 ```bash
-git clone https://github.com/ShovalBenjer/sqltok && cd sqltok
+git clone https://github.com/Zion-sewers/sqltok && cd sqltok
 python -m pip install -e ".[dev]"
 ```
 

@@ -31,7 +31,7 @@ rerun is free.
 One-time setup, then a release publishes automatically.
 
 1. On https://pypi.org, add a pending trusted publisher for the project:
-   owner `ShovalBenjer`, repository `sqltok`, workflow `publish.yml`.
+   owner `Zion-sewers`, repository `sqltok`, workflow `publish.yml`.
 2. Create the release on GitHub: Releases, Draft a new release, tag `v0.1.0`
    targeting `main`, paste the CHANGELOG, Publish. Publishing triggers
    `.github/workflows/publish.yml`, which builds and uploads the wheel.
@@ -49,4 +49,4 @@ twine upload dist/*
 Repo Settings, Pages, Source: Deploy from a branch, Branch: `gh-pages`. The
 `.github/workflows/site.yml` workflow renders the Quarto site and pushes to
 `gh-pages` on every push to `main`. The site lands at
-`https://shovalbenjer.github.io/sqltok/`.
+`https://Zion-sewers.github.io/sqltok/`.

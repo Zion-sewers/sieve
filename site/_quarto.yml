@@ -7,7 +7,7 @@ project:
 website:
   title: "SQLTok"
   description: "A schema token budget manager for Text-to-SQL. Send less schema, write better SQL, pay fewer tokens."
-  site-url: "https://shovalbenjer.github.io/sqltok/"
+  site-url: "https://Zion-sewers.github.io/sqltok/"
   favicon: assets/logo.png
   open-graph: true
   twitter-card: true
@@ -22,9 +22,9 @@ website:
       - text: "Blog"
         href: blog.qmd
       - text: "Docs"
-        href: https://github.com/ShovalBenjer/sqltok#readme
+        href: https://github.com/Zion-sewers/sqltok#readme
       - icon: github
-        href: https://github.com/ShovalBenjer/sqltok
+        href: https://github.com/Zion-sewers/sqltok
         aria-label: "GitHub"
   page-footer:
     background: "#0d1424"

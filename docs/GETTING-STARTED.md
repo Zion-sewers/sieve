@@ -18,15 +18,15 @@ SQLTok is not published to PyPI yet (the release path is documented in
 release). Until then, install from git:
 
 ```bash
-pip install "git+https://github.com/ShovalBenjer/sqltok.git"
+pip install "git+https://github.com/Zion-sewers/sqltok.git"
 ```
 
 Optional extras:
 
 ```bash
-pip install "sqltok[embeddings] @ git+https://github.com/ShovalBenjer/sqltok.git"   # sentence-transformers for dense retrieval
-pip install "sqltok[benchmark] @ git+https://github.com/ShovalBenjer/sqltok.git"    # anthropic, openai clients for live LLM runs
-pip install "sqltok[dev] @ git+https://github.com/ShovalBenjer/sqltok.git"          # pytest, hypothesis, ruff, mypy for contributors
+pip install "sqltok[embeddings] @ git+https://github.com/Zion-sewers/sqltok.git"   # sentence-transformers for dense retrieval
+pip install "sqltok[benchmark] @ git+https://github.com/Zion-sewers/sqltok.git"    # anthropic, openai clients for live LLM runs
+pip install "sqltok[dev] @ git+https://github.com/Zion-sewers/sqltok.git"          # pytest, hypothesis, ruff, mypy for contributors
 ```
 
 Verify the install:
