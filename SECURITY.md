@@ -11,7 +11,7 @@
 If you discover a security vulnerability in SQLTok, please report it responsibly.
 
 1. **Do not** open a public issue on GitHub for the vulnerability.
-2. Email the maintainer at `shoval.benjer@gmail.com` with the subject `SECURITY: SQLTok`.
+2. Email the maintainer at `maintainers@zion-sewers.invalid` with the subject `SECURITY: SQLTok`.
 3. Include a description of the vulnerability, steps to reproduce, and any suggested fixes.
 
 You should receive a response within 72 hours. Please allow up to 7 days for a patch or mitigation to be published.

@@ -18,7 +18,7 @@ join-connected. Deterministic, no API keys.
 ## Deploy (2 minutes, pick one)
 
 **Streamlit Community Cloud** (simplest, free):
-1. share.streamlit.io -> New app -> pick `ShovalBenjer/sqltok`.
+1. share.streamlit.io -> New app -> pick `Zion-sewers/sqltok`.
 2. Set the main file path to `demo/app.py`.
 3. Deploy. Public URL in ~2 minutes.
 

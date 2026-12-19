@@ -5,7 +5,7 @@ name: Publish to PyPI
 #
 #   1. Create the project owner/account on https://pypi.org
 #   2. Add a "pending" trusted publisher under the project's Publishing settings:
-#        Owner:        ShovalBenjer
+#        Owner:        Zion-sewers
 #        Repository:   sqltok
 #        Workflow:     publish.yml
 #   3. Then run this workflow manually (Actions tab -> Publish to PyPI -> Run),

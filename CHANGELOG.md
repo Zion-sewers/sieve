@@ -104,4 +104,4 @@ harness.
 - Test suite (no API keys required), `ruff` and `mypy` configuration, and CI on
   Python 3.11 and 3.12.
 
-[0.1.0]: https://github.com/ShovalBenjer/sqltok/releases/tag/v0.1.0
+[0.1.0]: https://github.com/Zion-sewers/sqltok/releases/tag/v0.1.0

@@ -16,8 +16,8 @@ Send less schema, write better SQL, pay fewer tokens.
 
 ::: {.badge-row}
 [![PyPI](https://img.shields.io/badge/pip%20install-sqltok-blue.svg)](https://pypi.org/project/sqltok/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/ShovalBenjer/sqltok/blob/main/LICENSE)
-[![GitHub](https://img.shields.io/badge/GitHub-sqltok-181717.svg?logo=github)](https://github.com/ShovalBenjer/sqltok)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/Zion-sewers/sqltok/blob/main/LICENSE)
+[![GitHub](https://img.shields.io/badge/GitHub-sqltok-181717.svg?logo=github)](https://github.com/Zion-sewers/sqltok)
 :::
 :::
 
@@ -107,4 +107,4 @@ pip install sqltok
 ```
 
 [Read the visual guide](posts/visual-guide-to-sqltok/index.qmd){.btn .btn-primary} &nbsp;
-[View on GitHub](https://github.com/ShovalBenjer/sqltok){.btn .btn-outline-light}
+[View on GitHub](https://github.com/Zion-sewers/sqltok){.btn .btn-outline-light}
